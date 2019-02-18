@@ -13,8 +13,8 @@
 * Refactor code-base (split/extract classes, organize folders, etc.)
 * Wrap sample code into one Editor class
 * Add tslining
+* Add jsdocs (comments)
 * _TODO: Add automated testing/building + CI process_
-* _TODO: Add jsdocs (comments)_
 
 ## Presentation/styling
 * New presentation modes: freeze, toggle background
