@@ -4,8 +4,8 @@
 * Rect-copy (template)
 * Polylines
 * Polygons
+* Make the rect-edges draggable
 * _TODO: Merge the two-point rect-selection with the click and drag approach_
-* _TODO: Make the rect-edges draggable_
 
 ## Code/structure
 * Wrap into npm package
