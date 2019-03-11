@@ -51,6 +51,7 @@ _Note: It is early ideation based on various request without specific timeframes
 * Add plugin system for selectors/regions, toolbar and filters
 * Extract keyboard shortcuts management into a separate module/package
 * Align/optimize styles (e.g., use css vars)
+* Allow styles customization
 * Add operations/commands history management (undo/redo) -- should be done on the app level
 * Add endpoints for localization
 
