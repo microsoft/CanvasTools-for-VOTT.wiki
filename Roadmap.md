@@ -15,11 +15,13 @@
 * Add tslining
 * Add jsdocs (comments)
 * _TODO: Add automated testing/building + CI process_
+* _TODO: Fix Edge compatibility issues_
 
 ## Presentation/styling
 * New presentation modes: freeze, toggle background
 * Filters pipeline + basic filters
 * Add toolbar UI + organize keyboard shortcuts
+* _TODO: Update toggling backgroung UI/styles_
 
 ## Optimization
 * Rewrite sorting regions to sort in-place
